@@ -10,9 +10,7 @@ GEM
       eventmachine (>= 0.12.9)
       http_parser.rb (~> 0)
     eventmachine (1.2.7)
-    eventmachine (1.2.7-x64-mingw32)
     ffi (1.15.5)
-    ffi (1.15.5-x64-mingw32)
     forwardable-extended (2.6.0)
     google-protobuf (3.25.5)
     http_parser.rb (0.8.0)
@@ -65,7 +63,8 @@ GEM
       base64 (>= 0.1.0)
       logger (>= 1.6.0)
       rack (>= 3.0.0, < 4)
-    rack-session (2.0.0)
+    rack-session (2.1.2)
+      base64 (>= 0.1.0)
       rack (>= 3.0.0)
     rake (13.0.6)
     rb-fsevent (0.11.2)
@@ -78,8 +77,6 @@ GEM
     sass-embedded (1.59.3)
       google-protobuf (~> 3.21)
       rake (>= 10.0.0)
-    sass-embedded (1.59.3-x64-mingw32)
-      google-protobuf (~> 3.21)
     sinatra (4.1.0)
       logger (>= 1.6.0)
       mustermann (~> 3.0)
@@ -107,7 +104,7 @@ GEM
 
 PLATFORMS
   ruby
-  x64-mingw32
+  x64-mingw-ucrt
 
 DEPENDENCIES
   jekyll
